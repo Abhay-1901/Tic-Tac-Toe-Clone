@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Bhaina+2&family=Roboto&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #6a11cb, #2575fc);
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+nav {
+    background-color: #1a0124;
+    color: white;
+    height: 65px;
+    font-size: 28px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style-type: none;
+}
+
+/* Game Layout */
+
+.gameContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    gap: 40px;
+}
+
+/* Game Grid */
+
+.container {
+    display: grid;
+    grid-template-rows: repeat(3, 10vw);
+    grid-template-columns: repeat(3, 10vw);
+    font-family: 'Roboto', sans-serif;
+    position: relative;
+}
+
+/* Boxes */
+
+.box {
+    border: 2px solid white;
+    font-size: 8vw;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.box:hover {
+    background-color: rgba(255, 255, 255, 0.2);
+    transform: scale(1.05);
+}
+
+/* Game Info */
+
+.info {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.gameInfo {
+    padding: 0 34px;
+    font-family: 'Baloo Bhaina 2', cursive;
+    color: white;
+}
+
+.gameInfo h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+/* Winning GIF */
+
+.imgbox img {
+    width: 0;
+    transition: width 0.8s ease-in-out;
+}
+
+/* Border Utilities */
+
+.br-0 {
+    border-right: 0;
+}
+
+.bl-0 {
+    border-left: 0;
+}
+
+.bt-0 {
+    border-top: 0;
+}
+
+.bb-0 {
+    border-bottom: 0;
+}
+
+/* Reset Button */
+
+#reset {
+    margin: 0 20px;
+    padding: 8px 20px;
+    background: #ff9800;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-family: 'Baloo Bhaina 2';
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#reset:hover {
+    background: #ffb74d;
+    transform: scale(1.05);
+}
+
+/* Winning Line */
+
+.line {
+    background-color: #ffeb3b;
+    height: 4px;
+    width: 0;
+    position: absolute;
+    transition: width 1s ease-in-out;
+}
+
+/* Responsive */
+
+@media screen and (max-width:950px) {
+
+    .gameContainer {
+        flex-wrap: wrap;
+    }
+
+    .gameInfo {
+        margin-top: 34px;
+        text-align: center;
+    }
+
+    .gameInfo h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        grid-template-rows: repeat(3, 20vw);
+        grid-template-columns: repeat(3, 20vw);
+    }
+}
